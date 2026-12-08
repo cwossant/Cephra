@@ -1,4 +1,4 @@
-# 🔋 Cephra - EV Charging Queue Management System
+# Cephra · EV Charging Queue Management
 
 ![Java](https://img.shields.io/badge/Java-21-orange)
 ![Maven](https://img.shields.io/badge/Maven-3.11.0-blue)
@@ -6,6 +6,12 @@
 ![MySQL](https://img.shields.io/badge/MySQL-8.0+-blue)
 ![Web](https://img.shields.io/badge/Web-PHP%20%2B%20HTML5-blue)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
+
+Cephra connects a Java Swing station console with a PHP mobile web interface so operators can manage charging bays and customers can join and track the queue.
+
+This repository is my fork of [the Cephra team project](https://github.com/usherkielvin/cephra-queue-system). I designed and developed the [customer-facing mobile web interface](Appweb/User/).
+
+[Setup guide](docs/SETUP.md) · [Web app](Appweb/README.md) · [Testing guide](docs/TESTING.md)
 
 ## 🎯 Introduction
 
